@@ -1,0 +1,1 @@
+Welcome to the Sankhya-SDK-dotnet wiki!
